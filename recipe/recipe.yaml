@@ -41,7 +41,9 @@ tests:
       imports:
         - revproxy
       pip_check: true
-      python_version: =${{ python_min }}
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
 
 about:
   summary: Reverse Proxy view that supports all HTTP methods, Diazo transformations and Single Sign-On.
